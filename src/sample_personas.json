@@ -1,0 +1,23 @@
+[
+  {
+    "name": "API Integration Developer",
+    "context": "Building a web application that needs to integrate with the API",
+    "questions": [
+      "How do I authenticate API requests?",
+      "What are the rate limits for API calls?",
+      "How do I handle errors in the API?",
+      "Where can I find example code for common use cases?"
+    ]
+  },
+  {
+    "name": "Documentation Explorer",
+    "context": "Evaluating the platform to see if it fits their use case",
+    "questions": [
+      "What features are available?",
+      "How much does it cost?",
+      "What are the main use cases?",
+      "How do I get started with a quick demo?"
+    ]
+  }
+]
+

@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project-specific: Generated output files
+*_personas.json
+docs_navigation_test_*.md
+docs_analysis_report.md
+
+# Keep the system prompt template
+!system_prompt.txt
+
+# Project-specific: Sample/test data (keep sample_personas.json, ignore others)
+chat-export-*.csv
+chat-export-*.json
+!sample_personas.json
+
+# Playwright
+.playwright/
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Logs
+*.log
+

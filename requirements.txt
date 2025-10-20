@@ -1,0 +1,15 @@
+# Core dependency - Claude Agent SDK
+claude-agent-sdk>=0.1.0
+
+# Testing
+pytest>=8.0.0
+
+# IMPORTANT: You must also have claude-code CLI installed and authenticated:
+#   npm install -g @anthropic-ai/claude-code
+#   claude-code auth login
+# 
+# See README.md for full setup instructions
+
+# Note: Playwright MCP (@playwright/mcp) is installed via npx and runs automatically
+# No manual installation needed - the scripts handle it
+
